@@ -23,10 +23,10 @@
       "featured": true
     },
     {
-      "name": "Optimization for Sustainability and Resilience",
-      "short_name": "Optimization + Resilience",
-      "repository": "Optimization-for-sustainability-and-resilience",
-      "research_role": "optimization, constrained decision models and network methods",
+      "name": "Mathematics Research Ecosystem",
+      "short_name": "Math Ecosystem",
+      "repository": "Dossiya-SE-Dossiya-SE",
+      "research_role": "mathematical foundations, numerical benchmarks and verification",
       "status": "active",
       "profile_order": 3,
       "featured": true

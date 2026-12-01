@@ -70,6 +70,8 @@ Physical reality → mathematical formulation → computation → verification �
 
 I distinguish mathematical derivation, numerical verification, empirical validation, and proposed applications. Each scientific artifact should state its assumptions, provenance, computational methods, results, uncertainty, reproducibility conditions, and limitations.
 
+The [governed scientific visual reference](SCIENTIFIC_VISUAL_REFERENCE.md) retains explanatory mathematical diagrams separately from the current academic profile. These diagrams are not measured infrastructure behavior.
+
 ## Academic affiliations and professional links
 
 **Current:** MSE Sustainable Engineering, Arizona State University · MSc Financial Engineering, WorldQuant University

@@ -4,8 +4,8 @@
   "allowlist_source": "data/projects.json",
   "evidence_state": "OBSERVED_PUBLIC_REPOSITORY_METADATA",
   "status": "live",
-  "generated_at": "2026-09-23T11:32:19+00:00",
-  "observation_scope": "Allowlisted public repository metadata, latest default-branch commit, and latest public release when available.",
+  "generated_at": "2026-12-01",
+  "observation_scope": "Allowlisted public repository metadata and default-branch commit observed on 2026-12-01; release fields retained from previous snapshot where available, not refreshed in this reconciliation.",
   "repositories": [
     {
       "repository": "dossiya-se.github.io",
@@ -20,12 +20,12 @@
       "language": "JavaScript",
       "default_branch": "main",
       "archived": false,
-      "updated_at": "2026-09-23T08:21:18Z",
-      "pushed_at": "2026-09-23T08:21:12Z",
+      "updated_at": "2026-10-12T07:46:44Z",
+      "pushed_at": "2026-12-01T18:13:41Z",
       "latest_commit": {
-        "sha": "1a5aa006250a",
-        "date": "2026-09-23T08:21:12Z",
-        "message": "Add deterministic Mathematical Art V5 motion suite (#28)"
+        "sha": "e96f7f19a641",
+        "date": "2026-12-01T18:13:41Z",
+        "message": "Add evidence-bounded scientific abstract and maturity statement"
       },
       "latest_release": null
     },
@@ -42,34 +42,34 @@
       "language": "Python",
       "default_branch": "main",
       "archived": false,
-      "updated_at": "2026-09-23T05:12:59Z",
-      "pushed_at": "2026-09-23T05:12:54Z",
+      "updated_at": "2026-10-12T06:30:21Z",
+      "pushed_at": "2026-12-01T18:47:04Z",
       "latest_commit": {
-        "sha": "84732c70af3d",
-        "date": "2026-09-23T05:12:54Z",
-        "message": "style: use sky blue for former gold accents"
+        "sha": "33747f3074f8",
+        "date": "2026-12-01T18:47:04Z",
+        "message": "Merge pull request #36 from Dossiya-SE/audit/manifest-reconciliation-20261201"
       },
       "latest_release": null
     },
     {
-      "repository": "Optimization-for-sustainability-and-resilience",
-      "display_name": "Optimization for Sustainability and Resilience",
-      "short_name": "Optimization + Resilience",
-      "research_role": "optimization, constrained decision models and network methods",
+      "repository": "Dossiya-SE-Dossiya-SE",
+      "display_name": "Mathematics Research Ecosystem",
+      "short_name": "Math Ecosystem",
+      "research_role": "mathematical foundations, numerical benchmarks and verification",
       "status": "active",
       "featured": true,
       "profile_order": 3,
-      "url": "https://github.com/Dossiya-SE/Optimization-for-sustainability-and-resilience",
+      "url": "https://github.com/Dossiya-SE/Dossiya-SE-Dossiya-SE",
       "visibility": "public",
-      "language": "TeX",
+      "language": "Python",
       "default_branch": "main",
       "archived": false,
-      "updated_at": "2026-09-23T05:13:04Z",
-      "pushed_at": "2026-09-23T05:13:00Z",
+      "updated_at": "2026-10-12T06:29:49Z",
+      "pushed_at": "2026-12-01T18:27:21Z",
       "latest_commit": {
-        "sha": "37f6d9f9b306",
-        "date": "2026-09-23T05:13:00Z",
-        "message": "style: use sky blue for former gold accents"
+        "sha": "3cd61232e853",
+        "date": "2026-12-01T18:27:20Z",
+        "message": "Merge pull request #23 from Dossiya-SE/research/core-mathematics-benchmarks-v1"
       },
       "latest_release": null
     },
@@ -86,12 +86,12 @@
       "language": "Python",
       "default_branch": "main",
       "archived": false,
-      "updated_at": "2026-09-23T05:22:16Z",
-      "pushed_at": "2026-09-23T05:22:11Z",
+      "updated_at": "2026-10-12T06:30:48Z",
+      "pushed_at": "2026-12-01T18:13:36Z",
       "latest_commit": {
-        "sha": "ed2059adf522",
-        "date": "2026-09-23T05:22:11Z",
-        "message": "style: use sky blue for former gold accents"
+        "sha": "169ced80225f",
+        "date": "2026-12-01T18:13:35Z",
+        "message": "Add evidence-bounded scientific abstract and maturity statement"
       },
       "latest_release": null
     },
@@ -108,12 +108,12 @@
       "language": "Python",
       "default_branch": "main",
       "archived": false,
-      "updated_at": "2026-09-23T05:10:13Z",
-      "pushed_at": "2026-09-23T05:10:09Z",
+      "updated_at": "2026-10-12T06:29:42Z",
+      "pushed_at": "2026-12-01T18:13:10Z",
       "latest_commit": {
-        "sha": "621ff2b4758a",
-        "date": "2026-09-23T05:10:08Z",
-        "message": "style: use sky blue for former gold accents"
+        "sha": "bfc761b8f0fa",
+        "date": "2026-12-01T18:13:09Z",
+        "message": "Add evidence-bounded scientific abstract and maturity statement"
       },
       "latest_release": null
     },
@@ -130,12 +130,12 @@
       "language": "Jupyter Notebook",
       "default_branch": "main",
       "archived": false,
-      "updated_at": "2026-09-07T03:07:02Z",
-      "pushed_at": "2026-09-07T03:06:58Z",
+      "updated_at": "2026-10-12T06:30:23Z",
+      "pushed_at": "2026-12-01T18:45:17Z",
       "latest_commit": {
-        "sha": "7c4b09e022ee",
-        "date": "2026-09-07T03:06:58Z",
-        "message": "Align README with mathematical surface engineering identity"
+        "sha": "4487076efdba",
+        "date": "2026-12-01T18:13:58Z",
+        "message": "Add evidence-bounded scientific abstract and maturity statement"
       },
       "latest_release": null
     }
