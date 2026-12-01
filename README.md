@@ -4,7 +4,7 @@
 
 <div align="center">
 
-**Research:** Differential Geometry · Dynamical Systems · Graph-Based Modeling · Viability Theory · Power–Transportation Systems
+**Research:** Dynamical Systems and Mathematical Modeling · Numerical Analysis and Scientific Computing · Inverse Problems, Statistical Inference, and Uncertainty Quantification · Physics-Informed Learning, Optimization, and Control of Interconnected Physical Systems
 
 </div>
 
