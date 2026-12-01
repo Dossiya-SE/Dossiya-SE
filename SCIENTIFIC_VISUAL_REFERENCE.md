@@ -3,9 +3,11 @@
 **Status:** supplementary mathematical communication, not the current academic profile or an empirical account of thesis findings. These retained visual fixtures explain an earlier conceptual research configuration; consult [the current profile](README.md) for current scope and evidence.
 
 <p align="center">
-<img src="assets/generated/coupled-network-3d-light.svg" alt="Conceptual coupled network, light version" width="100%" />
-<img src="assets/generated/coupled-network-3d-dark.svg" alt="Conceptual coupled network, dark version" width="100%" />
+<img src="assets/generated/coupled-network-3d-light.svg" alt="Static isometric 3D conceptual coupled network, light version" width="100%" />
+<img src="assets/generated/coupled-network-3d-dark.svg" alt="Static isometric 3D conceptual coupled network, dark version" width="100%" />
 </p>
+
+The depth is a visual encoding of multilayer structure, not geographic elevation. GitHub should not be treated as guaranteeing SVG animation; the static projection is the authoritative explanatory figure.
 
 ## 01 · Research problem
 

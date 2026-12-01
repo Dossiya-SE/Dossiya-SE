@@ -8,7 +8,7 @@ from xml.etree import ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"assets"/"generated"
-README=ROOT/"README.md"
+README=ROOT/"SCIENTIFIC_VISUAL_REFERENCE.md"
 CONTRACT=ROOT/"data"/"geometric-readme.json"
 
 FILES=[
