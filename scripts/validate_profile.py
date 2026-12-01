@@ -14,7 +14,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 GENERATED = ROOT / "assets" / "generated"
-README = ROOT / "README.md"
+README = ROOT / "SCIENTIFIC_VISUAL_REFERENCE.md"  # Governed explanatory visual surface, separate from academic profile.
 
 REQUIRED_MATH_OBJECTS = {"R_phys", "C", "G", "I", "F_G", "V", "rho_g", "u_star"}
 REQUIRED_GENERATED = {
@@ -97,6 +97,29 @@ def validate_readme() -> None:
     require("claim strength" in lower and "evidence strength" in lower, "README must state the claim/evidence invariant")
 
 
+def validate_academic_profile(projects: dict) -> None:
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    lower = text.lower()
+    headings = [
+        "## About Me",
+        "## Current research question",
+        "## Selected research and computational evidence",
+        "## Mathematical and computational methods",
+        "## Research ecosystem",
+        "## Scientific standards and reproducibility",
+        "## Academic affiliations and professional links",
+    ]
+    require(all(heading in text for heading in headings), "academic profile sections missing")
+    positions = [text.index(heading) for heading in headings]
+    require(positions == sorted(positions), "academic profile sections out of order")
+    require("SCIENTIFIC_VISUAL_REFERENCE.md" in text, "governed visual reference missing")
+    require("claim strength" in lower and "evidence strength" in lower, "academic evidence boundary missing")
+    require("not measured infrastructure behavior" in lower, "academic visual boundary missing")
+    for item in projects["projects"]:
+        require(f"https://github.com/Dossiya-SE/{item['repository']}" in text,
+                f"allowlisted public repository missing from academic profile: {item['repository']}")
+
+
 def validate_svg(name: str) -> str:
     path = GENERATED / name
     require(path.exists(), f"missing generated visual: {path.relative_to(ROOT)}")
@@ -151,6 +174,7 @@ def main() -> int:
     require(framework.get("schema_version") == "2.0", "framework schema must be 2.0")
     validate_declared_state(state, framework)
     validate_projects(projects, observed)
+    validate_academic_profile(projects)
     if not args.input_only:
         validate_generated()
         validate_readme()
