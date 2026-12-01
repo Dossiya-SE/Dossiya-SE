@@ -4,8 +4,8 @@
   "allowlist_source": "data/projects.json",
   "evidence_state": "OBSERVED_PUBLIC_REPOSITORY_METADATA",
   "status": "live",
-  "generated_at": "2026-12-01",
-  "observation_scope": "Allowlisted public repository metadata and default-branch commit observed on 2026-12-01; release fields retained from previous snapshot where available, not refreshed in this reconciliation.",
+  "generated_at": "2026-12-01T19:10:02+00:00",
+  "observation_scope": "Allowlisted public repository metadata, latest default-branch commit, and latest public release when available.",
   "repositories": [
     {
       "repository": "dossiya-se.github.io",
@@ -21,7 +21,7 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T07:46:44Z",
-      "pushed_at": "2026-12-01T18:13:41Z",
+      "pushed_at": "2026-12-01T19:05:05Z",
       "latest_commit": {
         "sha": "e96f7f19a641",
         "date": "2026-12-01T18:13:41Z",
@@ -131,7 +131,7 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:30:23Z",
-      "pushed_at": "2026-12-01T18:45:17Z",
+      "pushed_at": "2026-12-01T19:05:55Z",
       "latest_commit": {
         "sha": "4487076efdba",
         "date": "2026-12-01T18:13:58Z",
