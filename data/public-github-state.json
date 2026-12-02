@@ -4,7 +4,7 @@
   "allowlist_source": "data/projects.json",
   "evidence_state": "OBSERVED_PUBLIC_REPOSITORY_METADATA",
   "status": "live",
-  "generated_at": "2026-12-01T19:10:02+00:00",
+  "generated_at": "2026-12-02T02:16:43+00:00",
   "observation_scope": "Allowlisted public repository metadata, latest default-branch commit, and latest public release when available.",
   "repositories": [
     {
@@ -21,11 +21,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T07:46:44Z",
-      "pushed_at": "2026-12-01T19:05:05Z",
+      "pushed_at": "2026-12-01T20:33:47Z",
       "latest_commit": {
-        "sha": "e96f7f19a641",
-        "date": "2026-12-01T18:13:41Z",
-        "message": "Add evidence-bounded scientific abstract and maturity statement"
+        "sha": "6e6ab1cd8007",
+        "date": "2026-12-01T19:47:39Z",
+        "message": "Merge pull request #39 from Dossiya-SE/research/academic-portfolio-architecture-20261201"
       },
       "latest_release": null
     },
@@ -131,7 +131,7 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:30:23Z",
-      "pushed_at": "2026-12-01T19:05:55Z",
+      "pushed_at": "2026-12-01T19:18:18Z",
       "latest_commit": {
         "sha": "4487076efdba",
         "date": "2026-12-01T18:13:58Z",
