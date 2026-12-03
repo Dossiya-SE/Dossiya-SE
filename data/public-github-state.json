@@ -4,7 +4,7 @@
   "allowlist_source": "data/projects.json",
   "evidence_state": "OBSERVED_PUBLIC_REPOSITORY_METADATA",
   "status": "live",
-  "generated_at": "2026-12-02T02:16:43+00:00",
+  "generated_at": "2026-12-03T07:09:24+00:00",
   "observation_scope": "Allowlisted public repository metadata, latest default-branch commit, and latest public release when available.",
   "repositories": [
     {
@@ -21,7 +21,7 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T07:46:44Z",
-      "pushed_at": "2026-12-01T20:33:47Z",
+      "pushed_at": "2026-12-02T06:52:17Z",
       "latest_commit": {
         "sha": "6e6ab1cd8007",
         "date": "2026-12-01T19:47:39Z",
