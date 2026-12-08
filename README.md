@@ -6,7 +6,7 @@ My research interests connect computational mathematics, physics and sustainable
 
 ## Current research question
 
-My ASU thesis examines how transformer thermal inertia, electric-vehicle charging demand and temperature-dependent constraints affect service feasibility under extreme heat and uncertainty.
+My ASU thesis examines thermal interdependencies between power distribution and electrified transportation under extreme heat and uncertainty, including the effects of component dynamics, electrical coupling and temperature-dependent constraints on charging-service feasibility and resilience.
 
 ## Selected research and computational evidence
 
