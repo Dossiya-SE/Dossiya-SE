@@ -10,7 +10,7 @@
 
 ## About Me
 
-My passions lie in **computational mathematics, physics, and scientific communication**, guided by service, significance, and continuous learning. Through research, teaching, and interdisciplinary collaboration, I aspire to develop rigorous mathematical models and computational methods to design sustainable engineering systems, reengineer existing ones, advance engineering science, and educate future generations of engineers.
+My research interests are computational mathematics, physics, and scientific communication for sustainable engineering systems. My long-term goals are research and engineering education.
 
 My academic journey spans **Electrical Engineering, Physics, Sustainable Engineering, and Financial Engineering**. I currently pursue an MSE in Sustainable Engineering at Arizona State University and an MSc in Financial Engineering at WorldQuant University. I am interested not only in what models predict, but also in the mathematical principles, physical assumptions, and evidence that justify their predictions.
 
@@ -21,7 +21,7 @@ My ASU thesis investigates how transformer thermal inertia, electric-vehicle cha
 ## Selected research and computational evidence
 
 - **Electrothermal dynamics:** Derived conservation-based models, established exponential stability under specified network and forcing assumptions, and verified second-order spatial convergence using manufactured solutions.
-- **Inverse problems and model evaluation:** Identified parameter-scaling ambiguity (sensitivity Jacobian rank 10/11). Using 8,592 hourly transformer observations, conditional 24-hour hindcast RMSE decreased from 2.317°C to 0.877°C (62.1% below persistence; known forcing and reused evaluation; independent validation planned).
+- **Inverse problems and model evaluation:** Identified parameter-scaling ambiguity (sensitivity Jacobian rank 10/11). Using 8,592 hourly transformer observations, conditional 24-hour hindcast RMSE decreased from 2.317°C to 0.877°C (62.1% below persistence in that historical evaluation; realized future forcing and reused evaluation; independent validation pending).
 - **Electrified transportation:** Analyzed 24.47 million measurements from 18 charging experiments and derived necessary interval-energy bounds for idealized pooled charging using 35,313 qualified sessions across 12 sites.
 - **Interdisciplinary research:** At NUS, screened 282 publications and subsequently audited equations, units, and numerical consistency across 37 studies. At ASU SURI, analyzed 460 cross-sectional survey responses across seven constructs, reporting noncausal statistical associations.
 - **Scientific computing and optimization:** Implemented matrix methods, numerical integration, ODE solvers, nonlinear least squares, and machine learning. Formulated linear and integer generator-selection problems for 700 MW demand and derived a Gomory cut closing the LP integrality gap.
@@ -29,7 +29,7 @@ My ASU thesis investigates how transformer thermal inertia, electric-vehicle cha
 
 ## Mathematical and computational methods
 
-My work integrates dynamical systems, differential equations, Lyapunov stability, numerical analysis, inverse problems, statistical inference, uncertainty quantification, stochastic modeling, and constrained optimization. I use Python, Julia, C++, MATLAB, and scientific computing libraries. My current research explores physics-informed learning and control of interconnected physical systems.
+My work integrates dynamical systems, differential equations, Lyapunov stability, numerical analysis, inverse problems, statistical inference, uncertainty quantification, stochastic modeling, and constrained optimization. I use Python, Julia, C++, MATLAB, and scientific computing libraries. 
 
 ## Research ecosystem
 
