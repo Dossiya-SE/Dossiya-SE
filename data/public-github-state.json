@@ -4,7 +4,7 @@
   "allowlist_source": "data/projects.json",
   "evidence_state": "OBSERVED_PUBLIC_REPOSITORY_METADATA",
   "status": "live",
-  "generated_at": "2026-12-08T17:35:18+00:00",
+  "generated_at": "2026-12-08T18:16:18+00:00",
   "observation_scope": "Allowlisted public repository metadata, latest default-branch commit, and latest public release when available.",
   "repositories": [
     {
@@ -65,11 +65,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:29:49Z",
-      "pushed_at": "2026-12-08T13:07:38Z",
+      "pushed_at": "2026-12-08T17:38:21Z",
       "latest_commit": {
-        "sha": "a4d86a62662e",
-        "date": "2026-12-08T13:07:38Z",
-        "message": "Correct coordinate transformations, numerical domains and horizon integration (#26)"
+        "sha": "5a12aad42752",
+        "date": "2026-12-08T17:38:21Z",
+        "message": "Verify independent modal and curvature oracles and quantitative figure scale (#27)"
       },
       "latest_release": null
     },
