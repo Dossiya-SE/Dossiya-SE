@@ -19,6 +19,8 @@ def test_lp_primal_dual_certificate() -> None:
 def test_min_cost_flow_certificate() -> None:
     cert = min_cost_flow_certificate()
     assert cert.passed, cert.residuals
+    for key in ('dual_sign_violation', 'dual_stationarity', 'duality_gap', 'complementary_slackness'):
+        assert cert.residuals[key] <= 1e-9
 
 
 def test_equality_qp_certificate() -> None:
