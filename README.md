@@ -11,12 +11,13 @@ My ASU thesis examines how transformer thermal inertia, electric-vehicle chargin
 ## Selected research and computational evidence
 
 - Electrothermal models: conservation-based formulation, conditional exponential stability and second-order spatial convergence in manufactured-solution tests.
-- Inverse problems: parameter-scaling ambiguity (sensitivity Jacobian rank 10/11) and historical conditional transformer hindcasts. Independent validation remains pending.
-- Charging data: analysis of 24.47 million measurements from 18 experiments; necessary pooled-charging energy bounds using 35,313 qualified sessions across 12 sites.
-- Engineering computation: numerical linear algebra, ODEs, nonlinear estimation and generator-selection optimization.
-- Financial modeling: hidden Markov models and Heston–Bates calibration.
+- Inverse problems: sensitivity Jacobian rank 10/11; a historical 24-hour conditional hindcast on 8,592 hourly observations reported RMSE 2.317°C (persistence) versus 0.877°C (physics). Realized future forcing and reused evaluation windows limit interpretation; independent validation remains pending.
+- Charging data: previously reported analysis of 24.47 million measurements from 18 experiments and necessary pooled-charging energy bounds using 35,313 qualified sessions across 12 sites. These results are historical; independent reproduction and synchronized field validation remain open.
+- Engineering computation: numerical linear algebra, ODEs, nonlinear estimation and generator selection for 700 MW demand, including a Gomory cut closing the coursework LP integrality gap.
+- Financial modeling: collaborative three-state hidden Markov modeling of 5,469 VIX changes and Heston–Bates calibration.
+- NUS research: reported screening of 282 publications, followed by equation, unit and numerical audits across 37 studies. ASU SURI: noncausal statistical analysis of 460 cross-sectional responses.
 
-These are previously documented results and coursework; they do not establish independently validated coupled-system predictions.
+[Research evidence and limitations](https://dossiya-se.github.io/research-evidence.html). Historical evaluation configurations must not be combined or treated as independently validated coupled-system predictions.
 
 ## Mathematical and computational methods
 
