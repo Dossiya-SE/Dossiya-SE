@@ -16,12 +16,12 @@ My academic journey spans **Electrical Engineering, Physics, Sustainable Enginee
 
 ## Current research question
 
-My ASU thesis investigates how transformer thermal inertia, electric-vehicle charging demand, and temperature-dependent operating constraints interact under extreme heat and uncertainty. I study how these dynamics affect charging-service feasibility and infrastructure resilience.
+My ASU thesis investigates thermal interdependencies between power distribution and electrified transportation under extreme heat and uncertainty. It examines how component dynamics, electrical coupling and temperature-dependent constraints affect charging-service feasibility and resilience.
 
 ## Selected research and computational evidence
 
 - **Electrothermal dynamics:** Derived conservation-based models, established exponential stability under specified network and forcing assumptions, and verified second-order spatial convergence using manufactured solutions.
-- **Inverse problems and model evaluation:** Identified parameter-scaling ambiguity (sensitivity Jacobian rank 10/11). Using 8,592 hourly transformer observations, conditional 24-hour hindcast RMSE decreased from 2.317°C to 0.877°C (62.1% below persistence in that historical evaluation; realized future forcing and reused evaluation; independent validation pending).
+- **Inverse problems and model evaluation:** Identified parameter-scaling ambiguity (sensitivity Jacobian rank 10/11). A historical conditional 24-hour hindcast using 8,592 hourly transformer observations reported RMSE of 0.877°C versus 2.317°C for persistence (62.1% lower). Realized future forcing and reused evaluation limit the claim; independent validation remains pending.
 - **Electrified transportation:** Analyzed 24.47 million measurements from 18 charging experiments and derived necessary interval-energy bounds for idealized pooled charging using 35,313 qualified sessions across 12 sites.
 - **Interdisciplinary research:** At NUS, screened 282 publications and subsequently audited equations, units, and numerical consistency across 37 studies. At ASU SURI, analyzed 460 cross-sectional survey responses across seven constructs, reporting noncausal statistical associations.
 - **Scientific computing and optimization:** Implemented matrix methods, numerical integration, ODE solvers, nonlinear least squares, and machine learning. Formulated linear and integer generator-selection problems for 700 MW demand and derived a Gomory cut closing the LP integrality gap.
