@@ -4,7 +4,7 @@
   "allowlist_source": "data/projects.json",
   "evidence_state": "OBSERVED_PUBLIC_REPOSITORY_METADATA",
   "status": "live",
-  "generated_at": "2026-12-08T12:53:21+00:00",
+  "generated_at": "2026-12-08T13:43:26+00:00",
   "observation_scope": "Allowlisted public repository metadata, latest default-branch commit, and latest public release when available.",
   "repositories": [
     {
@@ -21,11 +21,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T07:46:44Z",
-      "pushed_at": "2026-12-08T12:52:28Z",
+      "pushed_at": "2026-12-08T13:35:29Z",
       "latest_commit": {
-        "sha": "5fb20082cd1e",
-        "date": "2026-12-08T12:52:28Z",
-        "message": "Apply scientific communication standard and correct README (#41)"
+        "sha": "9d4ba5e97ece",
+        "date": "2026-12-08T13:35:29Z",
+        "message": "Merge pull request #42 from Dossiya-SE/docs/concise-scientific-readme-20261208"
       },
       "latest_release": null
     },
@@ -43,11 +43,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:30:21Z",
-      "pushed_at": "2026-12-08T12:51:09Z",
+      "pushed_at": "2026-12-08T13:41:44Z",
       "latest_commit": {
-        "sha": "65bfd70a4cad",
-        "date": "2026-12-08T12:51:09Z",
-        "message": "Apply scientific communication standard and correct README (#37)"
+        "sha": "eef54b5e57d3",
+        "date": "2026-12-08T13:41:44Z",
+        "message": "Merge pull request #40 from Dossiya-SE/fix/reconcile-geometry-review-20261208"
       },
       "latest_release": null
     },
@@ -65,11 +65,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:29:49Z",
-      "pushed_at": "2026-12-08T12:41:13Z",
+      "pushed_at": "2026-12-08T13:07:38Z",
       "latest_commit": {
-        "sha": "3cd61232e853",
-        "date": "2026-12-01T18:27:20Z",
-        "message": "Merge pull request #23 from Dossiya-SE/research/core-mathematics-benchmarks-v1"
+        "sha": "a4d86a62662e",
+        "date": "2026-12-08T13:07:38Z",
+        "message": "Correct coordinate transformations, numerical domains and horizon integration (#26)"
       },
       "latest_release": null
     },
@@ -87,11 +87,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:30:48Z",
-      "pushed_at": "2026-12-08T12:41:58Z",
+      "pushed_at": "2026-12-08T13:43:01Z",
       "latest_commit": {
-        "sha": "169ced80225f",
-        "date": "2026-12-01T18:13:35Z",
-        "message": "Add evidence-bounded scientific abstract and maturity statement"
+        "sha": "7b86af0eb813",
+        "date": "2026-12-08T13:43:01Z",
+        "message": "Merge pull request #32 from Dossiya-SE/docs/concise-scientific-readme-20261208"
       },
       "latest_release": null
     },
@@ -109,11 +109,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:29:42Z",
-      "pushed_at": "2026-12-08T12:53:03Z",
+      "pushed_at": "2026-12-08T13:20:25Z",
       "latest_commit": {
-        "sha": "d072ceec8224",
-        "date": "2026-12-08T12:53:03Z",
-        "message": "Apply scientific communication standard and correct README (#7)"
+        "sha": "7f8ea2565601",
+        "date": "2026-12-08T13:20:25Z",
+        "message": "Validate complete archived HSPICE design sweep (#8)"
       },
       "latest_release": null
     },
@@ -131,11 +131,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:30:23Z",
-      "pushed_at": "2026-12-08T12:51:47Z",
+      "pushed_at": "2026-12-08T13:21:04Z",
       "latest_commit": {
-        "sha": "99b9726218cd",
-        "date": "2026-12-08T12:51:47Z",
-        "message": "Apply scientific communication standard and correct README (#3)"
+        "sha": "012d1b287bad",
+        "date": "2026-12-08T13:21:04Z",
+        "message": "Preserve literal code and mathematical fence boundaries (#4)"
       },
       "latest_release": null
     }
