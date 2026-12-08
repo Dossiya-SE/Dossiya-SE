@@ -4,7 +4,7 @@
   "allowlist_source": "data/projects.json",
   "evidence_state": "OBSERVED_PUBLIC_REPOSITORY_METADATA",
   "status": "live",
-  "generated_at": "2026-12-03T07:09:24+00:00",
+  "generated_at": "2026-12-08T12:53:21+00:00",
   "observation_scope": "Allowlisted public repository metadata, latest default-branch commit, and latest public release when available.",
   "repositories": [
     {
@@ -21,11 +21,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T07:46:44Z",
-      "pushed_at": "2026-12-02T06:52:17Z",
+      "pushed_at": "2026-12-08T12:52:28Z",
       "latest_commit": {
-        "sha": "6e6ab1cd8007",
-        "date": "2026-12-01T19:47:39Z",
-        "message": "Merge pull request #39 from Dossiya-SE/research/academic-portfolio-architecture-20261201"
+        "sha": "5fb20082cd1e",
+        "date": "2026-12-08T12:52:28Z",
+        "message": "Apply scientific communication standard and correct README (#41)"
       },
       "latest_release": null
     },
@@ -43,11 +43,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:30:21Z",
-      "pushed_at": "2026-12-01T18:47:04Z",
+      "pushed_at": "2026-12-08T12:51:09Z",
       "latest_commit": {
-        "sha": "33747f3074f8",
-        "date": "2026-12-01T18:47:04Z",
-        "message": "Merge pull request #36 from Dossiya-SE/audit/manifest-reconciliation-20261201"
+        "sha": "65bfd70a4cad",
+        "date": "2026-12-08T12:51:09Z",
+        "message": "Apply scientific communication standard and correct README (#37)"
       },
       "latest_release": null
     },
@@ -65,7 +65,7 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:29:49Z",
-      "pushed_at": "2026-12-01T18:27:21Z",
+      "pushed_at": "2026-12-08T12:41:13Z",
       "latest_commit": {
         "sha": "3cd61232e853",
         "date": "2026-12-01T18:27:20Z",
@@ -87,7 +87,7 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:30:48Z",
-      "pushed_at": "2026-12-01T18:13:36Z",
+      "pushed_at": "2026-12-08T12:41:58Z",
       "latest_commit": {
         "sha": "169ced80225f",
         "date": "2026-12-01T18:13:35Z",
@@ -109,11 +109,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:29:42Z",
-      "pushed_at": "2026-12-01T18:13:10Z",
+      "pushed_at": "2026-12-08T12:53:03Z",
       "latest_commit": {
-        "sha": "bfc761b8f0fa",
-        "date": "2026-12-01T18:13:09Z",
-        "message": "Add evidence-bounded scientific abstract and maturity statement"
+        "sha": "d072ceec8224",
+        "date": "2026-12-08T12:53:03Z",
+        "message": "Apply scientific communication standard and correct README (#7)"
       },
       "latest_release": null
     },
@@ -131,11 +131,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:30:23Z",
-      "pushed_at": "2026-12-01T19:18:18Z",
+      "pushed_at": "2026-12-08T12:51:47Z",
       "latest_commit": {
-        "sha": "4487076efdba",
-        "date": "2026-12-01T18:13:58Z",
-        "message": "Add evidence-bounded scientific abstract and maturity statement"
+        "sha": "99b9726218cd",
+        "date": "2026-12-08T12:51:47Z",
+        "message": "Apply scientific communication standard and correct README (#3)"
       },
       "latest_release": null
     }
