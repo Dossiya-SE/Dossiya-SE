@@ -68,11 +68,20 @@ def min_cost_flow_certificate() -> Certificate:
 
     x = result.x
     balance = A @ x - supply
+    # HiGHS dual marginals: equality multipliers free; lower >= 0, upper <= 0.
+    y = result.eqlin.marginals
+    lower = result.lower.marginals
+    upper = result.upper.marginals
+    dual_objective = float(supply @ y + capacities @ upper)
     residuals = {
         "node_balance": float(np.max(np.abs(balance))),
         "lower_bound_violation": float(max(0.0, -x.min())),
         "upper_bound_violation": float(max(0.0, np.max(x - capacities))),
         "objective_recompute": abs(float(costs @ x) - float(result.fun)),
+        "dual_sign_violation": float(max(0.0, -lower.min(), upper.max())),
+        "dual_stationarity": float(np.max(np.abs(costs - A.T @ y - lower - upper))),
+        "duality_gap": abs(float(costs @ x) - dual_objective),
+        "complementary_slackness": float(max(np.max(np.abs(lower * x)), np.max(np.abs(upper * (capacities - x))))),
     }
     return Certificate(max(residuals.values()) <= TOL, residuals)
 
