@@ -4,7 +4,7 @@
   "allowlist_source": "data/projects.json",
   "evidence_state": "OBSERVED_PUBLIC_REPOSITORY_METADATA",
   "status": "live",
-  "generated_at": "2026-12-08T13:43:26+00:00",
+  "generated_at": "2026-12-08T17:35:18+00:00",
   "observation_scope": "Allowlisted public repository metadata, latest default-branch commit, and latest public release when available.",
   "repositories": [
     {
@@ -21,11 +21,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T07:46:44Z",
-      "pushed_at": "2026-12-08T13:35:29Z",
+      "pushed_at": "2026-12-08T13:53:23Z",
       "latest_commit": {
-        "sha": "9d4ba5e97ece",
-        "date": "2026-12-08T13:35:29Z",
-        "message": "Merge pull request #42 from Dossiya-SE/docs/concise-scientific-readme-20261208"
+        "sha": "93181cf17eaf",
+        "date": "2026-12-08T13:53:23Z",
+        "message": "Align public research evidence with source verification (#43)"
       },
       "latest_release": null
     },
@@ -87,11 +87,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T06:30:48Z",
-      "pushed_at": "2026-12-08T13:43:01Z",
+      "pushed_at": "2026-12-08T13:48:15Z",
       "latest_commit": {
-        "sha": "7b86af0eb813",
-        "date": "2026-12-08T13:43:01Z",
-        "message": "Merge pull request #32 from Dossiya-SE/docs/concise-scientific-readme-20261208"
+        "sha": "d86c77e09804",
+        "date": "2026-12-08T13:48:15Z",
+        "message": "Enforce indicator evidence domains and qualify IRR root coverage (#33)"
       },
       "latest_release": null
     },
