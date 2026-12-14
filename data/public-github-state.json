@@ -4,7 +4,7 @@
   "allowlist_source": "data/projects.json",
   "evidence_state": "OBSERVED_PUBLIC_REPOSITORY_METADATA",
   "status": "live",
-  "generated_at": "2026-12-08T18:16:18+00:00",
+  "generated_at": "2026-12-14T07:49:48+00:00",
   "observation_scope": "Allowlisted public repository metadata, latest default-branch commit, and latest public release when available.",
   "repositories": [
     {
@@ -21,11 +21,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-10-12T07:46:44Z",
-      "pushed_at": "2026-12-08T13:53:23Z",
+      "pushed_at": "2026-12-13T20:50:14Z",
       "latest_commit": {
-        "sha": "93181cf17eaf",
-        "date": "2026-12-08T13:53:23Z",
-        "message": "Align public research evidence with source verification (#43)"
+        "sha": "842fc2f49aaa",
+        "date": "2026-12-13T20:50:14Z",
+        "message": "A13.1: record verified archive metadata and raw-data acceptance gates"
       },
       "latest_release": null
     },
