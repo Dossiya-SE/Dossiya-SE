@@ -4,7 +4,7 @@
   "allowlist_source": "data/projects.json",
   "evidence_state": "OBSERVED_PUBLIC_REPOSITORY_METADATA",
   "status": "live",
-  "generated_at": "2026-12-18T21:56:23+00:00",
+  "generated_at": "2026-12-19T05:04:55+00:00",
   "observation_scope": "Allowlisted public repository metadata, latest default-branch commit, and latest public release when available.",
   "repositories": [
     {
@@ -21,11 +21,11 @@
       "default_branch": "main",
       "archived": false,
       "updated_at": "2026-12-14T21:51:27Z",
-      "pushed_at": "2026-12-18T19:18:51Z",
+      "pushed_at": "2026-12-18T22:05:58Z",
       "latest_commit": {
-        "sha": "6a2c58ebd265",
-        "date": "2026-12-14T21:35:16Z",
-        "message": "A20: add gated sustainability calculator and independent learning self-check; preserve solver"
+        "sha": "1595f5a58a05",
+        "date": "2026-12-18T22:05:57Z",
+        "message": "A23: integrate guided virtual WaterSense ONE product demonstration"
       },
       "latest_release": null
     },
